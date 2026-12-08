@@ -1,0 +1,9 @@
+{
+  "name": "courtier-vps-deploy",
+  "version": "0.1.0",
+  "description": "Client du courtier HTTP pour vps_deploy",
+  "targets": [
+    "codex",
+    "claude"
+  ]
+}
